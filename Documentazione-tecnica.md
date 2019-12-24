@@ -48,14 +48,14 @@ Il servizio che forniamo deve permettere all’utente di visualizzare in tempo r
 2.&nbsp;Descrizione generale <br>
 &nbsp;&nbsp; 2.1 Funzionalità del prodotto <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; L’applicazione “EuroSport” deve: : <br>
-&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - Mostrare a video i campionati di calcio in un’apposita sezione da cui l’utente potrà &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;selezionare la sua preferenza; <br>
+&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - Mostrare a video i campionati di calcio in un’apposita sezione da cui l’utente potrà &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;selezionare la sua preferenza; <br>
  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - Mostrare a video i risultati delle partite in una certa giornata; <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - Mostrare a video i marcatori e gli assit man delle diverse partite in una giornata; <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - Mostrare a video la classifica di un certo campionato. <br>
  
 
 &nbsp;&nbsp; 2.2 Caratteristiche utente <br>
-&nbsp;&nbsp; L’utente dell’applicazione non deve avere particolari abilità in campo informatico, deve sapersi &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;muoversi all’interno di una pagina web.
+&nbsp;&nbsp; L’utente dell’applicazione non deve avere particolari abilità in campo informatico, deve sapersi &nbsp;&nbsp; &nbsp;&nbsp;&nbsp;muoversi all’interno di una pagina web.
 
 &nbsp;&nbsp; 2.3 Vincoli generali <br>
 &nbsp;&nbsp; Nessuno
