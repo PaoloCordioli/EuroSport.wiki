@@ -48,7 +48,7 @@ Il servizio che forniamo deve permettere all’utente di visualizzare in tempo r
 2.&nbsp;Descrizione generale <br>
 &nbsp;&nbsp; 2.1 Funzionalità del prodotto <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; L’applicazione “EuroSport” deve: : <br>
-&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - Mostrare a video i campionati di calcio in un’apposita sezione da cui l’utente potrà &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selezionare la sua preferenza; <br>
+&nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - Mostrare a video i campionati di calcio in un’apposita sezione da cui l’utente potrà &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;selezionare la sua preferenza; <br>
  &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - Mostrare a video i risultati delle partite in una certa giornata; <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - Mostrare a video i marcatori e gli assit man delle diverse partite in una giornata; <br>
 &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; - Mostrare a video la classifica di un certo campionato. <br>
@@ -66,9 +66,9 @@ Il servizio che forniamo deve permettere all’utente di visualizzare in tempo r
 3.&nbsp;Requisiti specifici <br>
 &nbsp;&nbsp; 3.1 Requisiti di interfaccia esterna <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1.1 Interfaccia utente <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “EuroSport” deve essere dotata di una friendly user interface, con menu  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(intestazione da cui scegliere i campionati),tabelle, pulsanti e calendario per selezionare una certa giornata. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “EuroSport” deve essere dotata di una friendly user interface, con menu  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(intestazione da cui scegliere i campionati),tabelle, pulsanti e calendario per selezionare una &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;certa giornata. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1.2 Interfaccia hardware <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “TodoList” non deve interfacciarsi con nessun sistema hardware. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “EuroSport” non deve interfacciarsi con nessun sistema hardware. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.1.3 Interfaccia software <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; L’applicazione “EuroSport” deve interfacciarsi con l’API per richiedere i dati necessari. <br>
 
