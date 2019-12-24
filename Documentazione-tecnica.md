@@ -79,7 +79,7 @@ Il servizio che forniamo deve permettere all’utente di visualizzare in tempo r
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.2 Input <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Scelta del campionato premendo sul relativo pulsante. <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.3 Elaborazione <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premendo sul pulsante di un campionato verrà settato in una variabile “IDcampionato” il &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;relativo ID. Verrà fatta successivamente una richiesta all’API con l’id salvato precedentemente il quale si preoccuperà di restituire le informazioni della classifica delle partite del campionato scelto. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Premendo sul pulsante di un campionato verrà settato in una variabile “IDcampionato” il &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;relativo ID. Verrà fatta successivamente una richiesta all’API con l’id salvato precedentemente il &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;quale si preoccuperà di restituire le informazioni della classifica delle partite del campionato scelto. <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.4 Output <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Come output verrà stampato a video automaticamente la classifica delle squadre presenti in &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;quel determinato campionato. La classifica è rappresentata in una tabella creata in html. <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1 Visualizzazione partite <br>
@@ -90,7 +90,7 @@ Il servizio che forniamo deve permettere all’utente di visualizzare in tempo r
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.3 Elaborazione <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Viene contattato l’API a cui vengono passati come parametri l’ID del campionato selezionato e &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;la data in formato gg.mm.aaa ed esso ci restituirà le partite di quella determinata giornata. <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3.2.1.4 Output <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Come output verranno stampate a video le partite di una determinata data fornita &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;precedentemente dall’utente accompagnate dalle relative informazioni quali: marcatori, assist &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;man e minuto in cui è stato segnato il gol. Nel caso la partita non sia stata ancora giocata verrà mostrato a video invece che il risultato, il relativo orario di inizio. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Come output verranno stampate a video le partite di una determinata data fornita &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;precedentemente dall’utente accompagnate dalle relative informazioni quali: marcatori, assist &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;man e minuto in cui è stato segnato il gol. Nel caso la partita non sia stata ancora giocata &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;verrà mostrato a video invece che il risultato, il relativo orario di inizio. <br> 
 
 &nbsp;&nbsp; 3.3 Requisiti di prestazione <br>
 &nbsp;&nbsp; Sono richiesti tempi di risposta ragionevolmente contenuti per la stampa a video delle classifiche e 
